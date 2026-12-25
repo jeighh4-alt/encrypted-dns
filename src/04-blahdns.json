@@ -1,0 +1,102 @@
+{
+    "names": {
+        "en": "BlahDNS"
+    },
+    "notes": {
+        "en": "Independent.",
+        "zh-CN": "独立运营",
+        "zh-TW": "獨立營運",
+        "es": "Independiente",
+        "de": "Unabhängiger Anbieter",
+        "fr": "Fournisseur indépendant",
+        "tr": "Bağımsız sağlayıcı",
+        "ru": "Независимый провайдер",
+        "uk": "Незалежний постачальник",
+        "ja": "独立系プロバイダ"
+    },
+    "website": "https://blahdns.com/",
+    "region": "US",
+    "censorship": true,
+    "consent": "Privacy policy:\nhttps://blahdns.com",
+    "filters": [
+        "malware",
+        "ads",
+        "tracking"
+    ],
+    "variants": {
+        "germany": {
+            "region": "DE",
+            "names": {
+                "en": "Germany",
+                "zh-CN": "德国",
+                "zh-TW": "德國",
+                "es": "Alemania",
+                "de": "Deutschland",
+                "fr": "Allemagne",
+                "tr": "Almanya",
+                "ru": "Германия",
+                "uk": "Німеччина",
+                "ja": "ドイツ",
+                "ar": "ألمانيا",
+                "id": "Jerman",
+                "pt": "Alemanha"
+            },
+            "ServerAddresses": [
+                "78.46.244.143",
+                "2a01:4f8:c17:ec67::1"
+            ],
+            "https": {
+                "ServerURLOrName": "https://doh-de.blahdns.com/dns-query"
+            },
+            "notes": {
+                "en": "Blocks ads, tracking & malware",
+                "zh-CN": "拦截广告、跟踪器和恶意软件",
+                "zh-TW": "阻擋廣告、追蹤器和惡意軟體",
+                "es": "Bloquea anuncios, rastreo y software malicioso",
+                "de": "Blockiert Werbung, Tracking und Schadsoftware",
+                "fr": "Bloque les publicités, les traqueurs et les logiciels malveillants",
+                "tr": "Reklamları, izleyicileri ve kötü amaçlı yazılımları engeller",
+                "ru": "Блокирует рекламу, трекеры и вредоносное ПО",
+                "uk": "Блокує рекламу, трекери та шкідливе ПЗ",
+                "ja": "広告、トラッキング、マルウェアをブロック"
+            }
+        },
+        "singapore": {
+            "region": "SG",
+            "names": {
+                "en": "Singapore",
+                "zh-CN": "新加坡",
+                "zh-TW": "新加坡",
+                "es": "Singapur",
+                "de": "Singapur",
+                "fr": "Singapour",
+                "tr": "Singapur",
+                "ru": "Сингапур",
+                "uk": "Сінгапур",
+                "ja": "シンガポール",
+                "ar": "سنغافورة",
+                "id": "Singapura",
+                "pt": "Singapura"
+            },
+            "ServerAddresses": [
+                "46.250.226.242",
+                "2407:3640:2205:1668::1"
+            ],
+            "https": {
+                "ServerURLOrName": "https://doh-sg.blahdns.com/dns-query"
+            },
+            "notes": {
+                "en": "Blocks ads, tracking & malware",
+                "zh-CN": "拦截广告、跟踪器和恶意软件",
+                "zh-TW": "阻擋廣告、追蹤器和惡意軟體",
+                "es": "Bloquea anuncios, rastreo y software malicioso",
+                "de": "Blockiert Werbung, Tracking und Schadsoftware",
+                "fr": "Bloque les publicités, les traqueurs et les logiciels malveillants",
+                "tr": "Reklamları, izleyicileri ve kötü amaçlı yazılımları engeller",
+                "ru": "Блокирует рекламу, трекеры и вредоносное ПО",
+                "uk": "Блокує рекламу, трекери та шкідливе ПЗ",
+                "ja": "広告、トラッキング、マルウェアをブロック"
+            }
+        }
+    }
+}

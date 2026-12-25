@@ -1,0 +1,35 @@
+{
+    "names": {
+        "en": "keweonDNS"
+    },
+    "notes": {
+        "en": "Operated by Aviontex. Blocks ads & tracking",
+        "zh-CN": "由 Aviontex 运营，拦截广告和跟踪器",
+        "zh-TW": "由 Aviontex 營運，阻擋廣告和追蹤器",
+        "es": "Gestionado por Aviontex. Bloquea anuncios y rastreo",
+        "de": "Betrieben von Aviontex. Blockiert Werbung und Tracking",
+        "fr": "Exploité par Aviontex. Bloque les publicités et les traqueurs",
+        "tr": "Aviontex tarafından işletilir. Reklamları ve izleyicileri engeller",
+        "ru": "Оператор — Aviontex. Блокирует рекламу и трекеры",
+        "uk": "Оператор — Aviontex. Блокує рекламу й трекери",
+        "ja": "Aviontex が運営。広告とトラッキングをブロック"
+    },
+    "operator": "Aviontex",
+    "website": "https://forum.xda-developers.com/t/keweondns-info-facts-and-what-is-keweon-actually.4576651/",
+    "region": "DE",
+    "censorship": true,
+    "filters": [
+        "ads",
+        "tracking"
+    ],
+    "variants": {
+        "default": {
+            "https": {
+                "ServerURLOrName": "https://dns.keweon.center/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns.keweon.center"
+            }
+        }
+    }
+}

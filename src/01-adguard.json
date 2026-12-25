@@ -1,0 +1,176 @@
+{
+    "names": {
+        "en": "AdGuard DNS"
+    },
+    "notes": {
+        "en": "Operated by AdGuard Software Ltd.",
+        "zh-CN": "由 AdGuard 运营",
+        "zh-TW": "由 AdGuard 營運",
+        "es": "Gestionado por AdGuard Software Ltd.",
+        "de": "Betrieben von AdGuard Software Ltd.",
+        "fr": "Exploité par AdGuard Software Ltd.",
+        "tr": "AdGuard Software Ltd. tarafından işletilir",
+        "ru": "Оператор — AdGuard Software Ltd.",
+        "uk": "Оператор — AdGuard Software Ltd.",
+        "ja": "AdGuard Software Ltd. が運営"
+    },
+    "operator": "AdGuard Software Ltd.",
+    "website": "https://adguard-dns.io/kb/general/dns-providers/#default",
+    "region": "RU",
+    "censorship": true,
+    "variants": {
+        "default": {
+            "names": {
+                "en": "Default",
+                "zh-CN": "默认",
+                "zh-TW": "預設",
+                "es": "Predeterminado",
+                "de": "Standard",
+                "fr": "Par défaut",
+                "tr": "Varsayılan",
+                "ru": "По умолчанию",
+                "uk": "Типовий",
+                "ja": "デフォルト",
+                "ar": "افتراضي",
+                "id": "Bawaan",
+                "pt": "Padrão"
+            },
+            "notes": {
+                "en": "Blocks ads, tracking & phishing",
+                "zh-CN": "拦截广告、跟踪器和钓鱼网站",
+                "zh-TW": "阻擋廣告、追蹤器和釣魚網站",
+                "es": "Bloquea anuncios, rastreadores y sitios de phishing",
+                "de": "Blockiert Werbung, Tracking und Phishing",
+                "fr": "Bloque les publicités, les traqueurs et les sites d’hameçonnage",
+                "tr": "Reklamları, izleyicileri ve kimlik avı sitelerini engeller",
+                "ru": "Блокирует рекламу, трекеры и фишинговые сайты",
+                "uk": "Блокує рекламу, трекери й фішингові сайти",
+                "ja": "広告、トラッキング、フィッシングをブロック"
+            },
+            "filters": [
+                "ads",
+                "tracking",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2a10:50c0::ad1:ff",
+                "2a10:50c0::ad2:ff",
+                "94.140.14.14",
+                "94.140.15.15"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.adguard.com/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns.adguard.com"
+            }
+        },
+        "family": {
+            "website": "https://adguard-dns.io/kb/general/dns-providers/#family-protection",
+            "names": {
+                "en": "Family Protection",
+                "zh-CN": "家庭保护",
+                "zh-TW": "家庭保護",
+                "es": "Protección familiar",
+                "de": "Familienschutz",
+                "fr": "Protection familiale",
+                "tr": "Aile Koruması",
+                "ru": "Семейная защита",
+                "uk": "Сімейний захист",
+                "ja": "ファミリー保護",
+                "ar": "الحماية العائلية",
+                "id": "Perlindungan keluarga",
+                "pt": "Proteção familiar"
+            },
+            "tableName": {
+                "en": "Family",
+                "de": "Familienschutz",
+                "es": "Protección familiar",
+                "fr": "Protection familiale",
+                "ja": "ファミリー",
+                "ru": "Семейная защита",
+                "tr": "Aile",
+                "uk": "Сімейний захист",
+                "zh-CN": "家庭保护",
+                "zh-TW": "家庭保護",
+                "ar": "عائلي",
+                "id": "Keluarga",
+                "pt": "Família"
+            },
+            "notes": {
+                "en": "Blocks `Default` + malware & adult content",
+                "zh-CN": "沿用默认版的过滤规则，并拦截恶意软件和成人内容",
+                "zh-TW": "沿用預設版的過濾規則，並封鎖惡意軟體和成人內容",
+                "es": "Aplica los filtros del perfil predeterminado y también bloquea software malicioso y contenido para adultos",
+                "de": "Blockiert zusätzlich zum Standardprofil Schadsoftware und Inhalte für Erwachsene",
+                "fr": "Reprend les filtres du profil par défaut et bloque aussi les logiciels malveillants et le contenu pour adultes",
+                "tr": "Varsayılan profilin engellediklerine ek olarak kötü amaçlı yazılımları ve yetişkinlere yönelik içerikleri engeller",
+                "ru": "Применяет фильтры стандартного профиля и дополнительно блокирует вредоносное ПО и контент для взрослых",
+                "uk": "Застосовує фільтри типового профілю й додатково блокує шкідливе ПЗ та вміст для дорослих",
+                "ja": "デフォルトのブロック対象に加え、マルウェアと成人向けコンテンツをブロック"
+            },
+            "filters": [
+                "malware",
+                "adult",
+                "ads",
+                "tracking",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2a10:50c0::bad1:ff",
+                "2a10:50c0::bad2:ff",
+                "94.140.14.15",
+                "94.140.15.16"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns-family.adguard.com/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns-family.adguard.com"
+            }
+        },
+        "nofilter": {
+            "website": "https://adguard-dns.io/kb/general/dns-providers/#non-filtering",
+            "names": {
+                "en": "Non-filtering",
+                "zh-CN": "无过滤",
+                "zh-TW": "無過濾",
+                "es": "Sin filtrado",
+                "de": "Ohne Filterung",
+                "fr": "Sans filtrage",
+                "tr": "Filtresiz",
+                "ru": "Без фильтрации",
+                "uk": "Без фільтрування",
+                "ja": "フィルタリングなし",
+                "ar": "بلا تصفية",
+                "id": "Tanpa filter",
+                "pt": "Sem filtro"
+            },
+            "notes": {
+                "en": "Non-filtering",
+                "zh-CN": "无过滤",
+                "zh-TW": "無過濾",
+                "es": "Sin filtrado",
+                "de": "Ohne Filterung",
+                "fr": "Sans filtrage",
+                "tr": "Filtreleme yapmaz",
+                "ru": "Без фильтрации",
+                "uk": "Без фільтрування",
+                "ja": "フィルタリングなし"
+            },
+            "censorship": false,
+            "ServerAddresses": [
+                "2a10:50c0::1:ff",
+                "2a10:50c0::2:ff",
+                "94.140.14.140",
+                "94.140.14.141"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns-unfiltered.adguard.com/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns-unfiltered.adguard.com"
+            }
+        }
+    }
+}

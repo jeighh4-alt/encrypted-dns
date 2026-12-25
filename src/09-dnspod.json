@@ -1,0 +1,38 @@
+{
+    "names": {
+        "en": "DNSPod Public DNS",
+        "zh-CN": "DNSPod 公共 DNS",
+        "zh-TW": "DNSPod 公用 DNS"
+    },
+    "notes": {
+        "en": "Operated by DNSPod Inc., a Tencent Cloud Company",
+        "zh-CN": "由腾讯云旗下的 DNSPod 运营",
+        "zh-TW": "由騰訊雲旗下的 DNSPod 營運",
+        "es": "Gestionado por DNSPod Inc., una empresa de Tencent Cloud",
+        "de": "Betrieben von DNSPod Inc., einem Unternehmen von Tencent Cloud",
+        "fr": "Exploité par DNSPod Inc., une société de Tencent Cloud",
+        "tr": "Tencent Cloud bünyesindeki DNSPod Inc. tarafından işletilir",
+        "ru": "Оператор — DNSPod Inc., компания Tencent Cloud",
+        "uk": "Оператор — DNSPod Inc., компанія Tencent Cloud",
+        "ja": "Tencent Cloud 傘下の DNSPod Inc. が運営"
+    },
+    "operator": {
+        "en": "DNSPod Inc. (Tencent Cloud)",
+        "ja": "DNSPod Inc.（Tencent Cloud）",
+        "zh-CN": "DNSPod Inc.（腾讯云）",
+        "zh-TW": "DNSPod Inc.（騰訊雲）"
+    },
+    "website": "https://www.dnspod.com/products/public.dns",
+    "region": "CN",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "https": {
+                "ServerURLOrName": "https://doh.pub/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dot.pub"
+            }
+        }
+    }
+}

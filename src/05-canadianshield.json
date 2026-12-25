@@ -1,0 +1,160 @@
+{
+    "names": {
+        "en": "Canadian Shield",
+        "fr": "Bouclier canadien de CIRA"
+    },
+    "notes": {
+        "en": "Operated by the Canadian Internet Registration Authority (CIRA)",
+        "zh-CN": "由加拿大互联网注册管理机构（CIRA）运营",
+        "zh-TW": "由加拿大網際網路註冊管理機構（CIRA）營運",
+        "es": "Gestionado por la Autoridad Canadiense de Registro de Internet (CIRA)",
+        "de": "Betrieben von der Canadian Internet Registration Authority (CIRA)",
+        "fr": "Exploité par l’Autorité canadienne pour les enregistrements Internet (CIRA)",
+        "tr": "Kanada İnternet Kayıt Kurumu (CIRA) tarafından işletilir",
+        "ru": "Оператор — Канадское управление по регистрации доменов (CIRA)",
+        "uk": "Оператор — Канадська служба реєстрації доменів (CIRA)",
+        "ja": "カナダインターネット登録機関（CIRA）が運営"
+    },
+    "operator": {
+        "en": "Canadian Internet Registration Authority (CIRA)",
+        "de": "der Canadian Internet Registration Authority (CIRA)",
+        "es": "la Autoridad Canadiense de Registro de Internet (CIRA)",
+        "fr": "l’Autorité canadienne pour les enregistrements Internet (CIRA)",
+        "ja": "カナダインターネット登録機関（CIRA）",
+        "ru": "Канадское управление по регистрации доменов (CIRA)",
+        "tr": "Kanada İnternet Kayıt Kurumu (CIRA)",
+        "uk": "Канадська служба реєстрації доменів (CIRA)",
+        "zh-CN": "加拿大互联网注册管理机构（CIRA）",
+        "zh-TW": "加拿大網際網路註冊管理機構（CIRA）",
+        "ar": "الهيئة الكندية لتسجيل نطاقات الإنترنت (CIRA)",
+        "id": "Otoritas Pendaftaran Domain Internet Kanada (CIRA)",
+        "pt": "Autoridade Canadense de Registro de Domínios (CIRA)"
+    },
+    "website": "https://www.cira.ca/cybersecurity-services/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses",
+    "region": "CA",
+    "censorship": false,
+    "variants": {
+        "private": {
+            "ServerAddresses": [
+                "2620:10a:80bb::10",
+                "2620:10a:80bc::10",
+                "149.112.121.10",
+                "149.112.122.10"
+            ],
+            "https": {
+                "ServerURLOrName": "https://private.canadianshield.cira.ca/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "private.canadianshield.cira.ca"
+            },
+            "names": {
+                "en": "Private",
+                "zh-CN": "隐私版",
+                "zh-TW": "隱私版",
+                "es": "Privado",
+                "de": "Privat",
+                "fr": "Privé",
+                "tr": "Özel",
+                "ru": "Приватный",
+                "uk": "Приватний",
+                "ja": "プライベート",
+                "ar": "خاص",
+                "id": "Privat",
+                "pt": "Privado"
+            }
+        },
+        "protected": {
+            "names": {
+                "en": "Protected",
+                "zh-CN": "安全防护",
+                "zh-TW": "安全防護",
+                "es": "Con protección",
+                "de": "Geschützt",
+                "fr": "Protégé",
+                "tr": "Korumalı",
+                "ru": "Защита от угроз",
+                "uk": "Захист від загроз",
+                "ja": "セキュリティ",
+                "ar": "محمي",
+                "id": "Terlindungi",
+                "pt": "Protegido"
+            },
+            "notes": {
+                "en": "Blocks malware & phishing",
+                "zh-CN": "拦截恶意软件和钓鱼网站",
+                "zh-TW": "阻擋惡意軟體和釣魚網站",
+                "es": "Bloquea software malicioso y phishing",
+                "de": "Blockiert Schadsoftware und Phishing",
+                "fr": "Bloque les logiciels malveillants et l’hameçonnage",
+                "tr": "Kötü amaçlı yazılımları ve kimlik avını engeller",
+                "ru": "Блокирует вредоносное ПО и фишинг",
+                "uk": "Блокує шкідливе ПЗ та фішинг",
+                "ja": "マルウェアとフィッシングをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2620:10a:80bb::20",
+                "2620:10a:80bc::20",
+                "149.112.121.20",
+                "149.112.122.20"
+            ],
+            "https": {
+                "ServerURLOrName": "https://protected.canadianshield.cira.ca/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "protected.canadianshield.cira.ca"
+            }
+        },
+        "family": {
+            "names": {
+                "en": "Family",
+                "zh-CN": "家庭版",
+                "zh-TW": "家庭版",
+                "es": "Protección familiar",
+                "de": "Familienschutz",
+                "fr": "Famille",
+                "tr": "Aile",
+                "ru": "Семейный фильтр",
+                "uk": "Сімейний фільтр",
+                "ja": "ファミリー",
+                "ar": "عائلي",
+                "id": "Keluarga",
+                "pt": "Família"
+            },
+            "notes": {
+                "en": "Blocks malware, phishing & adult content",
+                "zh-CN": "拦截恶意软件、网络钓鱼网站和成人内容",
+                "zh-TW": "封鎖惡意軟體、網路釣魚網站和成人內容",
+                "es": "Bloquea software malicioso, phishing y contenido para adultos",
+                "de": "Blockiert Schadsoftware, Phishing und Inhalte für Erwachsene",
+                "fr": "Bloque les logiciels malveillants, l’hameçonnage et les contenus pour adultes",
+                "tr": "Kötü amaçlı yazılımları, kimlik avını ve yetişkinlere yönelik içerikleri engeller",
+                "ru": "Блокирует вредоносное ПО, фишинг и контент для взрослых",
+                "uk": "Блокує шкідливе ПЗ, фішинг і вміст для дорослих",
+                "ja": "マルウェア、フィッシング、成人向けコンテンツをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "adult",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2620:10a:80bb::30",
+                "2620:10a:80bc::30",
+                "149.112.121.30",
+                "149.112.122.30"
+            ],
+            "https": {
+                "ServerURLOrName": "https://family.canadianshield.cira.ca/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "family.canadianshield.cira.ca"
+            }
+        }
+    }
+}

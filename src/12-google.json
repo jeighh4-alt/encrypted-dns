@@ -1,0 +1,39 @@
+{
+    "names": {
+        "en": "Google Public DNS",
+        "zh-CN": "Google 公共 DNS",
+        "zh-TW": "Google 公用 DNS"
+    },
+    "notes": {
+        "en": "Operated by Google LLC",
+        "zh-CN": "由 Google 运营",
+        "zh-TW": "由 Google 營運",
+        "es": "Gestionado por Google LLC",
+        "de": "Betrieben von Google LLC",
+        "fr": "Exploité par Google LLC",
+        "tr": "Google LLC tarafından işletilir",
+        "ru": "Оператор — Google LLC",
+        "uk": "Оператор — Google LLC",
+        "ja": "Google LLC が運営"
+    },
+    "operator": "Google LLC",
+    "website": "https://developers.google.com/speed/public-dns/docs/secure-transports",
+    "region": "US",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "ServerAddresses": [
+                "2001:4860:4860::8888",
+                "2001:4860:4860::8844",
+                "8.8.8.8",
+                "8.8.4.4"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.google/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns.google"
+            }
+        }
+    }
+}

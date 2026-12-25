@@ -1,0 +1,281 @@
+{
+    "names": {
+        "en": "DNS4EU"
+    },
+    "notes": {
+        "en": "Operated by a consortium lead by Whalebone.",
+        "zh-CN": "由 Whalebone 牵头的联盟运营",
+        "zh-TW": "由 Whalebone 主導的聯盟營運",
+        "es": "Gestionado por un consorcio liderado por Whalebone",
+        "de": "Betrieben von einem Konsortium unter der Leitung von Whalebone",
+        "fr": "Exploité par un consortium sous la direction de Whalebone",
+        "tr": "Whalebone liderliğindeki bir konsorsiyum tarafından işletilir",
+        "ru": "Управляется консорциумом во главе с Whalebone",
+        "uk": "Сервісом керує консорціум на чолі з Whalebone",
+        "ja": "Whalebone が主導するコンソーシアムが運営"
+    },
+    "operator": {
+        "en": "a Whalebone-led consortium",
+        "de": "einem Konsortium unter der Leitung von Whalebone",
+        "es": "un consorcio liderado por Whalebone",
+        "fr": "un consortium sous la direction de Whalebone",
+        "ja": "Whalebone が主導するコンソーシアム",
+        "ru": "консорциум во главе с Whalebone",
+        "tr": "Whalebone liderliğindeki bir konsorsiyum",
+        "uk": "консорціум на чолі з Whalebone",
+        "zh-CN": "Whalebone 牵头的联盟",
+        "zh-TW": "Whalebone 主導的聯盟",
+        "ar": "ائتلاف بقيادة Whalebone",
+        "id": "konsorsium yang dipimpin Whalebone",
+        "pt": "consórcio liderado pela Whalebone"
+    },
+    "website": "https://www.joindns4.eu/for-public",
+    "region": "CZ",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "ServerAddresses": [
+                "2a13:1001::86:54:11:100",
+                "2a13:1001::86:54:11:200",
+                "86.54.11.100",
+                "86.54.11.200"
+            ],
+            "https": {
+                "ServerURLOrName": "https://unfiltered.joindns4.eu/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "unfiltered.joindns4.eu"
+            },
+            "names": {}
+        },
+        "malware": {
+            "names": {
+                "en": "Protective",
+                "es": "Con protección",
+                "de": "Schutzfilter",
+                "fr": "Avec protection",
+                "tr": "Güvenlik",
+                "ru": "С защитой",
+                "uk": "Із захистом",
+                "ja": "セキュリティ",
+                "zh-CN": "安全防护",
+                "zh-TW": "安全防護",
+                "ar": "الحماية",
+                "id": "Perlindungan",
+                "pt": "Proteção"
+            },
+            "notes": {
+                "en": "Blocks Malware.",
+                "zh-CN": "拦截恶意软件",
+                "zh-TW": "封鎖惡意軟體",
+                "es": "Bloquea software malicioso",
+                "de": "Blockiert Schadsoftware",
+                "fr": "Bloque les logiciels malveillants",
+                "tr": "Kötü amaçlı yazılımları engeller",
+                "ru": "Блокирует вредоносное ПО",
+                "uk": "Блокує шкідливе ПЗ",
+                "ja": "マルウェアをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware"
+            ],
+            "ServerAddresses": [
+                "2a13:1001::86:54:11:1",
+                "2a13:1001::86:54:11:201",
+                "86.54.11.1",
+                "86.54.11.201"
+            ],
+            "https": {
+                "ServerURLOrName": "https://protective.joindns4.eu/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "protective.joindns4.eu"
+            }
+        },
+        "protective-ads": {
+            "names": {
+                "en": "Protective ad-blocking",
+                "zh-CN": "安全防护＋广告拦截",
+                "zh-TW": "安全防護＋廣告封鎖",
+                "es": "Con protección y bloqueo de anuncios",
+                "de": "Mit Schutz und Werbeblocker",
+                "fr": "Avec protection et blocage des publicités",
+                "tr": "Güvenlik + reklam engelleme",
+                "ru": "С защитой и блокировкой рекламы",
+                "uk": "Із захистом і блокуванням реклами",
+                "ja": "セキュリティ＋広告ブロック",
+                "ar": "حماية مع حجب الإعلانات",
+                "id": "Perlindungan dengan pemblokiran iklan",
+                "pt": "Proteção com bloqueio de anúncios"
+            },
+            "tableName": {
+                "en": "Ad-blocking",
+                "de": "Werbefilter",
+                "es": "Bloqueo de anuncios",
+                "fr": "Blocage des publicités",
+                "ja": "広告ブロック",
+                "ru": "Блокировка рекламы",
+                "tr": "Reklam engelleme",
+                "uk": "Блокування реклами",
+                "zh-CN": "广告拦截",
+                "zh-TW": "廣告封鎖",
+                "ar": "حجب الإعلانات",
+                "id": "Pemblokiran iklan",
+                "pt": "Bloqueio de anúncios"
+            },
+            "notes": {
+                "en": "Blocks Malware and Ads",
+                "zh-CN": "拦截恶意软件和广告",
+                "zh-TW": "封鎖惡意軟體和廣告",
+                "es": "Bloquea software malicioso y anuncios",
+                "de": "Blockiert Schadsoftware und Werbung",
+                "fr": "Bloque les logiciels malveillants et les publicités",
+                "tr": "Kötü amaçlı yazılımları ve reklamları engeller",
+                "ru": "Блокирует вредоносное ПО и рекламу",
+                "uk": "Блокує шкідливе ПЗ та рекламу",
+                "ja": "マルウェアと広告をブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "ads"
+            ],
+            "ServerAddresses": [
+                "2a13:1001::86:54:11:13",
+                "2a13:1001::86:54:11:213",
+                "86.54.11.13",
+                "86.54.11.213"
+            ],
+            "https": {
+                "ServerURLOrName": "https://noads.joindns4.eu/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "noads.joindns4.eu"
+            }
+        },
+        "protective-child": {
+            "names": {
+                "en": "Protective with child protection",
+                "zh-CN": "安全防护＋儿童上网保护",
+                "zh-TW": "安全防護＋兒童上網防護",
+                "es": "Con protección y control parental",
+                "de": "Mit Schutz und Kinderschutzfilter",
+                "fr": "Avec protection et contrôle parental",
+                "tr": "Güvenlik + çocuklar için içerik filtresi",
+                "ru": "С защитой и детским фильтром",
+                "uk": "Із захистом і дитячим фільтром",
+                "ja": "セキュリティ＋子ども向けフィルター",
+                "ar": "حماية مع تصفية للأطفال",
+                "id": "Perlindungan dengan filter anak",
+                "pt": "Proteção com filtro infantil"
+            },
+            "tableName": {
+                "en": "Child protection",
+                "de": "Kinderschutz",
+                "es": "Control parental",
+                "fr": "Contrôle parental",
+                "ja": "子ども向けフィルター",
+                "ru": "Детский фильтр",
+                "tr": "Çocuklar için içerik filtresi",
+                "uk": "Дитячий фільтр",
+                "zh-CN": "儿童上网保护",
+                "zh-TW": "兒童上網防護",
+                "ar": "حماية الأطفال",
+                "id": "Perlindungan anak",
+                "pt": "Proteção infantil"
+            },
+            "notes": {
+                "en": "Blocks malware and explicit content.",
+                "zh-CN": "拦截恶意软件和色情内容",
+                "zh-TW": "封鎖惡意軟體和色情內容",
+                "es": "Bloquea software malicioso y contenido explícito",
+                "de": "Blockiert Schadsoftware und explizite Inhalte",
+                "fr": "Bloque les logiciels malveillants et les contenus explicites",
+                "tr": "Kötü amaçlı yazılımları ve müstehcen içerikleri engeller",
+                "ru": "Блокирует вредоносное ПО и откровенный контент",
+                "uk": "Блокує шкідливе ПЗ та відвертий вміст",
+                "ja": "マルウェアと成人向けコンテンツをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "adult"
+            ],
+            "ServerAddresses": [
+                "2a13:1001::86:54:11:12",
+                "2a13:1001::86:54:11:212",
+                "86.54.11.12",
+                "86.54.11.212"
+            ],
+            "https": {
+                "ServerURLOrName": "https://child.joindns4.eu/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "child.joindns4.eu"
+            }
+        },
+        "protective-child-ads": {
+            "names": {
+                "en": "Protective with child protection & ad-blocking",
+                "zh-CN": "安全防护＋儿童上网保护＋广告拦截",
+                "zh-TW": "安全防護＋兒童上網防護＋廣告封鎖",
+                "es": "Con protección, control parental y bloqueo de anuncios",
+                "de": "Mit Schutz, Kinderschutzfilter und Werbeblocker",
+                "fr": "Avec protection, contrôle parental et blocage des publicités",
+                "tr": "Güvenlik + çocuklar için içerik filtresi + reklam engelleme",
+                "ru": "С защитой, детским фильтром и блокировкой рекламы",
+                "uk": "Із захистом, дитячим фільтром і блокуванням реклами",
+                "ja": "セキュリティ＋子ども向けフィルター＋広告ブロック",
+                "ar": "حماية مع تصفية للأطفال وحجب الإعلانات",
+                "id": "Perlindungan dengan filter anak dan pemblokiran iklan",
+                "pt": "Proteção com filtro infantil e bloqueio de anúncios"
+            },
+            "tableName": {
+                "en": "Child + ad-blocking",
+                "de": "Kinderschutz + Werbefilter",
+                "es": "Control parental y bloqueo de anuncios",
+                "fr": "Contrôle parental et blocage des publicités",
+                "ja": "子ども向けフィルター＋広告ブロック",
+                "ru": "Детский фильтр и блокировка рекламы",
+                "tr": "Çocuklar için içerik filtresi + reklam engelleme",
+                "uk": "Дитячий фільтр і блокування реклами",
+                "zh-CN": "儿童上网保护＋广告拦截",
+                "zh-TW": "兒童上網防護＋廣告封鎖",
+                "ar": "حماية الأطفال وحجب الإعلانات",
+                "id": "Perlindungan anak dan pemblokiran iklan",
+                "pt": "Proteção infantil e bloqueio de anúncios"
+            },
+            "notes": {
+                "en": "Blocks Malware, Ads and explicit content",
+                "zh-CN": "拦截恶意软件、广告和色情内容",
+                "zh-TW": "封鎖惡意軟體、廣告和色情內容",
+                "es": "Bloquea software malicioso, anuncios y contenido explícito",
+                "de": "Blockiert Schadsoftware, Werbung und explizite Inhalte",
+                "fr": "Bloque les logiciels malveillants, les publicités et les contenus explicites",
+                "tr": "Kötü amaçlı yazılımları, reklamları ve müstehcen içerikleri engeller",
+                "ru": "Блокирует вредоносное ПО, рекламу и откровенный контент",
+                "uk": "Блокує шкідливе ПЗ, рекламу й відвертий вміст",
+                "ja": "マルウェア、広告、成人向けコンテンツをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "adult",
+                "ads"
+            ],
+            "ServerAddresses": [
+                "2a13:1001::86:54:11:11",
+                "2a13:1001::86:54:11:211",
+                "86.54.11.11",
+                "86.54.11.211"
+            ],
+            "https": {
+                "ServerURLOrName": "https://child-noads.joindns4.eu/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "child-noads.joindns4.eu"
+            }
+        }
+    }
+}

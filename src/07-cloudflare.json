@@ -1,0 +1,125 @@
+{
+    "names": {
+        "en": "Cloudflare 1.1.1.1"
+    },
+    "notes": {
+        "en": "Operated by Cloudflare Inc.",
+        "zh-CN": "由 Cloudflare 公司运营",
+        "zh-TW": "由 Cloudflare 公司營運",
+        "es": "Gestionado por Cloudflare Inc.",
+        "de": "Betrieben von Cloudflare Inc.",
+        "fr": "Exploité par Cloudflare Inc.",
+        "tr": "Cloudflare Inc. tarafından işletilir",
+        "ru": "Оператор — Cloudflare Inc.",
+        "uk": "Оператор — Cloudflare Inc.",
+        "ja": "Cloudflare Inc. が運営"
+    },
+    "operator": "Cloudflare Inc.",
+    "website": "https://developers.cloudflare.com/1.1.1.1/encryption/",
+    "region": "US",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "ServerAddresses": [
+                "2606:4700:4700::1111",
+                "2606:4700:4700::1001",
+                "1.1.1.1",
+                "1.0.0.1"
+            ],
+            "https": {
+                "ServerURLOrName": "https://cloudflare-dns.com/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "one.one.one.one"
+            }
+        },
+        "malware": {
+            "names": {
+                "en": "Security",
+                "zh-CN": "安全",
+                "zh-TW": "安全",
+                "es": "Filtro de seguridad",
+                "de": "Sicherheitsfilter",
+                "fr": "Filtre de sécurité",
+                "tr": "Güvenlik",
+                "ru": "Защита от угроз",
+                "uk": "Захист від загроз",
+                "ja": "セキュリティ",
+                "ar": "الأمان",
+                "id": "Keamanan",
+                "pt": "Segurança"
+            },
+            "notes": {
+                "en": "Blocks malware & phishing",
+                "zh-CN": "拦截恶意软件和钓鱼网站",
+                "zh-TW": "阻擋惡意軟體和釣魚網站",
+                "es": "Bloquea software malicioso y phishing",
+                "de": "Blockiert Schadsoftware und Phishing",
+                "fr": "Bloque les logiciels malveillants et l’hameçonnage",
+                "tr": "Kötü amaçlı yazılımları ve kimlik avını engeller",
+                "ru": "Блокирует вредоносное ПО и фишинг",
+                "uk": "Блокує шкідливе ПЗ та фішинг",
+                "ja": "マルウェアとフィッシングをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2606:4700:4700::1112",
+                "2606:4700:4700::1002",
+                "1.1.1.2",
+                "1.0.0.2"
+            ],
+            "https": {
+                "ServerURLOrName": "https://security.cloudflare-dns.com/dns-query"
+            }
+        },
+        "family": {
+            "website": "https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families",
+            "names": {
+                "en": "Family",
+                "zh-CN": "家庭版",
+                "zh-TW": "家庭版",
+                "es": "Protección familiar",
+                "de": "Familienschutz",
+                "fr": "Filtre familial",
+                "tr": "Aile",
+                "ru": "Семейный фильтр",
+                "uk": "Сімейний фільтр",
+                "ja": "ファミリー",
+                "ar": "عائلي",
+                "id": "Keluarga",
+                "pt": "Família"
+            },
+            "notes": {
+                "en": "Blocks malware, phishing & adult content",
+                "zh-CN": "拦截恶意软件、网络钓鱼网站和成人内容",
+                "zh-TW": "封鎖惡意軟體、網路釣魚網站和成人內容",
+                "es": "Bloquea software malicioso, phishing y contenido para adultos",
+                "de": "Blockiert Schadsoftware, Phishing und Inhalte für Erwachsene",
+                "fr": "Bloque les logiciels malveillants, l’hameçonnage et les contenus pour adultes",
+                "tr": "Kötü amaçlı yazılımları, kimlik avını ve yetişkinlere yönelik içerikleri engeller",
+                "ru": "Блокирует вредоносное ПО, фишинг и контент для взрослых",
+                "uk": "Блокує шкідливе ПЗ, фішинг і вміст для дорослих",
+                "ja": "マルウェア、フィッシング、成人向けコンテンツをブロック"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "adult",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2606:4700:4700::1113",
+                "2606:4700:4700::1003",
+                "1.1.1.3",
+                "1.0.0.3"
+            ],
+            "https": {
+                "ServerURLOrName": "https://family.cloudflare-dns.com/dns-query"
+            }
+        }
+    }
+}

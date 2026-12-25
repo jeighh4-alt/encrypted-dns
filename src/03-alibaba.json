@@ -1,0 +1,39 @@
+{
+    "names": {
+        "en": "Aliyun Public DNS",
+        "zh-CN": "阿里云公共 DNS",
+        "zh-TW": "阿里雲公用 DNS"
+    },
+    "notes": {
+        "en": "Operated by Alibaba Cloud Ltd.",
+        "zh-CN": "由阿里云计算运营",
+        "zh-TW": "由阿里雲計算營運",
+        "es": "Gestionado por Alibaba Cloud Ltd.",
+        "de": "Betrieben von Alibaba Cloud Ltd.",
+        "fr": "Exploité par Alibaba Cloud Ltd.",
+        "tr": "Alibaba Cloud Ltd. tarafından işletilir",
+        "ru": "Оператор — Alibaba Cloud Ltd.",
+        "uk": "Оператор — Alibaba Cloud Ltd.",
+        "ja": "Alibaba Cloud Ltd. が運営"
+    },
+    "operator": "Alibaba Cloud Ltd.",
+    "website": "https://www.alidns.com/",
+    "region": "CN",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "ServerAddresses": [
+                "2400:3200::1",
+                "2400:3200:baba::1",
+                "223.5.5.5",
+                "223.6.6.6"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.alidns.com/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns.alidns.com"
+            }
+        }
+    }
+}

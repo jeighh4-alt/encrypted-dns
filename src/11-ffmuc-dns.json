@@ -1,0 +1,37 @@
+{
+    "names": {
+        "en": "FFMUC-DNS"
+    },
+    "notes": {
+        "en": "FFMUC free DNS servers provided by Freifunk München.",
+        "zh-CN": "由 Freifunk München 提供的免费 DNS 服务",
+        "zh-TW": "由 Freifunk München 提供的免費 DNS 服務",
+        "es": "Servidores DNS gratuitos de Freifunk München (FFMUC)",
+        "de": "Kostenlose DNS-Server von Freifunk München (FFMUC)",
+        "fr": "Serveurs DNS gratuits de Freifunk München (FFMUC)",
+        "tr": "Freifunk München’in sunduğu ücretsiz FFMUC DNS sunucuları",
+        "ru": "Бесплатные DNS-серверы FFMUC от Freifunk München",
+        "uk": "Безплатні DNS-сервери FFMUC від Freifunk München",
+        "ja": "Freifunk München が提供する無料の FFMUC DNS サーバー"
+    },
+    "operator": "Freifunk München",
+    "website": "https://ffmuc.net/wiki/knb:dohdot_en",
+    "region": "DE",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "ServerAddresses": [
+                "2001:678:e68:f000::",
+                "2001:678:ed0:f000::",
+                "5.1.66.255",
+                "185.150.99.255"
+            ],
+            "https": {
+                "ServerURLOrName": "https://doh.ffmuc.net/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dot.ffmuc.net"
+            }
+        }
+    }
+}
